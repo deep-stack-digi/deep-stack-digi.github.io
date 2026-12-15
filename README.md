@@ -59,13 +59,11 @@ grep -o '\[[^]]*\]' index.html privacy/index.html support/index.html 404.html | 
 ### Home (`index.html`)
 
 - [ ] `[Category]`
-- [ ] `[Android / iOS]`
 - [ ] `[google-play-link]`
 - [ ] `[app-store-link]`
 
 ### Privacy Policy (`privacy/index.html`)
 
-- [ ] `[Android / iOS]`
 - [ ] `[Month DD, YYYY]` (effective date)
 - [ ] `[In one or two sentences, say what the app does and whether it collects any personal data.]`
 - [ ] `[Information you give us, for example an email address when you create an account.]`
