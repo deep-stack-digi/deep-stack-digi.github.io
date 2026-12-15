@@ -55,22 +55,16 @@ grep -o '\[[^]]*\]' index.html privacy/index.html support/index.html 404.html | 
 
 - [ ] `[hello@yourdomain.com]` (also in `mailto:` links)
 - [ ] `[terms-link]`: add a Terms of Use page or URL, or remove the footer link
-- [ ] `[Year]`
-- [ ] `[LLC]`
-- [ ] `[City, State]`
 
 ### Home (`index.html`)
 
-- [ ] `[App name]`
 - [ ] `[Category]`
 - [ ] `[Android / iOS]`
-- [ ] `[One or two sentences on what the app does and who it's for.]`
 - [ ] `[google-play-link]`
 - [ ] `[app-store-link]`
 
 ### Privacy Policy (`privacy/index.html`)
 
-- [ ] `[App name]`
 - [ ] `[Android / iOS]`
 - [ ] `[Month DD, YYYY]` (effective date)
 - [ ] `[In one or two sentences, say what the app does and whether it collects any personal data.]`
@@ -90,7 +84,6 @@ grep -o '\[[^]]*\]' index.html privacy/index.html support/index.html 404.html | 
 
 ### Support (`support/index.html`)
 
-- [ ] `[App name]`
 - [ ] `[support@yourdomain.com]` (also in the `mailto:` link)
 - [ ] `[X]` (reply time in business days, and deletion time in days)
 - [ ] `[Settings → About]`
