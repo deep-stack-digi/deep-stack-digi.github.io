@@ -2,7 +2,7 @@
 
 The official website for DeepStack Digital. It also hosts the app's Privacy Policy and Support pages for the app stores.
 
-Live: https://deep-stack-digi.github.io/deepstackdigital.github.io/
+Live: https://deep-stack-digi.github.io/
 
 ## Local preview
 
@@ -41,7 +41,7 @@ git push origin main
 3. Add apex **AAAA** records: `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153`.
 4. Add a **CNAME** record for `www` pointing to `deep-stack-digi.github.io`.
 5. In the repo's Settings → Pages, set the domain and turn on **Enforce HTTPS**.
-6. Replace `https://deep-stack-digi.github.io/deepstackdigital.github.io/` with the new base URL in the canonical, `og:url` and `og:image` tags of every page, in all of `404.html`'s links, and in this README.
+6. Replace `https://deep-stack-digi.github.io/` with the new base URL in the canonical, `og:url` and `og:image` tags of every page, in all of `404.html`'s links, and in this README.
 
 ## Before launch
 
